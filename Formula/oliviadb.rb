@@ -1,7 +1,6 @@
 class Oliviadb < Formula
   desc "Hierarchical database with ACID transactions, DL/I and MCP"
   homepage "https://olivia-db.com/"
-  version "0.5.5"
   license "Apache-2.0"
 
   on_macos do
