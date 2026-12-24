@@ -5,22 +5,22 @@ class Oliviadb < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/OliviaDB/oliviadb/releases/download/v0.6.9/oliviadb-v0.6.9-aarch64-apple-darwin.tar.gz"
-      sha256 "d77a08c5ba90a03aa50103d3076370cff4c3aaf97908cf5b1f8a978b55314a7a"
+      url "https://github.com/OliviaDB/oliviadb/releases/download/v0.6.10/oliviadb-v0.6.10-aarch64-apple-darwin.tar.gz"
+      sha256 "17a3e200b906b0d917d8050c0f1bd39b08b37d63b7e78c1cbcd18c6fc627b451"
     end
     on_intel do
-      url "https://github.com/OliviaDB/oliviadb/releases/download/v0.6.9/oliviadb-v0.6.9-x86_64-apple-darwin.tar.gz"
-      sha256 "7f9fa45778a99deb83c4c80fedef6f1d0674d38a86f637789873848ed2e7699a"
+      url "https://github.com/OliviaDB/oliviadb/releases/download/v0.6.10/oliviadb-v0.6.10-x86_64-apple-darwin.tar.gz"
+      sha256 "3c637341494565eb8bf025e79fb1b7a2ee7adbbb008a77cf2b7244af2f18ccb1"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/OliviaDB/oliviadb/releases/download/v0.6.9/oliviadb-v0.6.9-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "50addc1ff23f0bc04fb1ce2414f760fb79c3622994bc7ec30fb8a1f96c27effb"
+      url "https://github.com/OliviaDB/oliviadb/releases/download/v0.6.10/oliviadb-v0.6.10-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "cad2aca4a408ad60d97abfa640670de217a050afd9040196f055c2474d97bdd1"
     end
     on_intel do
-      url "https://github.com/OliviaDB/oliviadb/releases/download/v0.6.9/oliviadb-v0.6.9-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7b77f127f1e53c93c92b131154c31b40439ba0c009b4d6d799c99bd5b302f37f"
+      url "https://github.com/OliviaDB/oliviadb/releases/download/v0.6.10/oliviadb-v0.6.10-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "37401bbb979b71d1a70780f274df470f6a3cde1dd7a7e6d8a44feeade61b3297"
     end
   end
 
